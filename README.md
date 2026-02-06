@@ -40,6 +40,7 @@ Avant de commencer, assurez-vous d'avoir les éléments suivants installés sur 
     ```bash
    mvn clean install
    ```
+PS : Vous devrez dézipper le dossier src (trop volumineux pour un dépôt classique)
 
 ---
 
@@ -61,3 +62,4 @@ Le projet suit une architecture DAO, divisée en plusieurs composants :
   - [Scott Michelon](https://gitlab.info.iut-tlse3.fr/mcs4885a)
   - [Ewen Montout](https://gitlab.info.iut-tlse3.fr/mnw5134a)
   - [Natalia Ros](https://gitlab.info.iut-tlse3.fr/rsn5211a)
+
